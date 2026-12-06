@@ -9,10 +9,9 @@ import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
 
 import java.util.ArrayList;
-import java.util.Arrays;
+
 import java.util.List;
 
-import org.hibernate.annotations.OnDelete;
 
 @Entity 
 @Table(name = "UE08_PERSON")

@@ -83,12 +83,12 @@ public class Movie {
     }
 
     public void addCharacter(MovieCharacter character) {
-        character.add(character);
+        characters.add(character);
         character.setMovie(this);
     }
 
     public void removeCharacter(MovieCharacter character){
         characters.remove(character);
-        characters.setMovie(null);
+        character.setMovie(null);
     }
 }

@@ -1,5 +1,7 @@
 package de.hsh.inform.dbs2.entities;
 import jakarta.persistence.*;
+
+
 @Entity 
 @Table(name = "UE08_MOVIECHARACTER")
 
