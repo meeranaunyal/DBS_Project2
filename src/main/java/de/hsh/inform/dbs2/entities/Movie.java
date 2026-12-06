@@ -74,6 +74,10 @@ public class Movie {
         this.year = year;
     }
 
+    public Set<Genre> getgGenres(){
+        return genres;
+    }
+
     public List<MovieCharacter> getCharacters(){
         return characters;
     }
