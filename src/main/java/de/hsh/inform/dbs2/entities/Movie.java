@@ -34,7 +34,7 @@ public class Movie {
         orphanRemoval = true
     )
     @OrderBy("position ASC")
-    private List<MovieCharacter>characters =new ArrayList<>();
+    private List<MovieCharacter> characters =new ArrayList<>();
 
     public Movie(String title, String type, int year) {
         this.title = title;

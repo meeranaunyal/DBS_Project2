@@ -64,7 +64,7 @@ public class Main {
                         );
                     }
 
-                    for (MovieCharacter character : movie.getCharacter()) {
+                    for (MovieCharacter character : movie.getCharacters()) {
 
                         System.out.println(
                             "Character: " + character.getCharacter()
