@@ -7,6 +7,7 @@
 		<class>de.hsh.inform.dbs2.entities.Movie</class>
 		<class>de.hsh.inform.dbs2.entities.Genre</class>
 		<class>de.hsh.inform.dbs2.entites.Person</class>
+		<class>de.hash.inform.dbs2.entities.MovieCharacter</class>
 		<properties>
 			<property name="jakarta.persistence.jdbc.driver"
 					  value="org.postgresql.Driver" />
@@ -20,7 +21,7 @@
 			<property name="jakarta.persistence.jdbc.user" value="xxxx" />
 			<property name="jakarta.persistence.jdbc.password" value="yyyy" />
 			-->
-
+ 
 			<property name="hibernate.show_sql" value="true" />
 			<property name="hibernate.format_sql" value="true" />
 
