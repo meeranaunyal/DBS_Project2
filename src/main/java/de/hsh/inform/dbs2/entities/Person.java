@@ -5,7 +5,15 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+import org.hibernate.annotations.OnDelete;
+
 @Entity 
 @Table(name = "UE08_PERSON")
 
@@ -17,6 +25,9 @@ public class Person {
 
 	@Column(nullable = false, unique = true)
 	private String name;
+
+	@OneToMany(mappedBy = "person")
+	private List<MovieCharacter> characters = new ArrayList<>();
 
 	public Person() {
 	}
@@ -36,4 +47,8 @@ public class Person {
 	public void setName(String name) {
 		this.name = name;
 	}	
+
+	public List<MovieCharacter> getCharacters(){
+		return characters;
+	}
 }

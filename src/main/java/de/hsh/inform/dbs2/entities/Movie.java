@@ -74,7 +74,7 @@ public class Movie {
         this.year = year;
     }
 
-    public Set<Genre> getgGenres(){
+    public Set<Genre> getGenres(){
         return genres;
     }
 
